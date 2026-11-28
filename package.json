@@ -5,7 +5,7 @@
   "description": "Beginner-friendly Parking Lot low-level design in TypeScript",
   "scripts": {
     "build": "tsc",
-    "test": "node --test"
+    "test": "npm run build && node --test"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
