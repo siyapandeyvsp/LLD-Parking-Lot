@@ -46,3 +46,19 @@ tests/
 - TypeScript
 - Node.js
 - npm
+
+## Run locally
+
+```bash
+npm install
+npm test
+```
+
+`npm test` compiles the TypeScript source and runs the tests in `tests/`.
+
+## Current implementation notes
+
+- Repositories are in-memory implementations. Data is not persisted after the process stops.
+- Payment is simulated and always succeeds in this first version.
+- The first available spot is selected. Spot-size compatibility and preferred allocation order are still open design decisions.
+- The fixed fee is the allocated spot's `baseFare`; parking duration is not part of the calculation.
