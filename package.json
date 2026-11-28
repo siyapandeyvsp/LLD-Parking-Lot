@@ -1,0 +1,14 @@
+{
+  "name": "lld-parking-lot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly Parking Lot low-level design in TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
